@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en" data-edition="newsprint">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAMUEL JOSHUA — VOL. 01 // AI/ML &amp; Python Engineering Chronicle</title>
+  <meta
+    name="description"
+    content="Portfolio of Samuel Joshua — AI/ML Engineering Student & Python Developer in Bangalore. Neo-Brutalist Retro Editorial Monograph featuring ResQNow, AI Sign Language Translator, and AI College Admission System."
+  />
+
+  <!-- Typography: Editorial Serif + Neo-Brutalist Grotesk + Technical Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Subtle SVG Halftone & Paper Noise Overlay -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Top Utility Press Bar -->
+  <div class="press-bar">
+    <div class="press-bar__left">
+      <span class="badge-live"><span class="pulse-dot"></span> OPEN TO ENTRY-LEVEL AI/ML &amp; SWE ROLES</span>
+      <span class="press-bar__meta">BLR // 12.9716° N, 77.5946° E</span>
+      <span class="press-bar__meta" id="ist-clock">IST --:--:--</span>
+    </div>
+    <div class="press-bar__right">
+      <span class="edition-label">INK EDITION:</span>
+      <div class="edition-switcher" role="group" aria-label="Color edition switcher">
+        <button class="edition-btn is-active" data-set-edition="newsprint" type="button">NEWSPRINT</button>
+        <button class="edition-btn" data-set-edition="blueprint" type="button">BLUEPRINT</button>
+        <button class="edition-btn" data-set-edition="midnight" type="button">LATE PRESS</button>
+      </div>
+      <button class="print-btn" id="print-dossier-btn" type="button" title="Print as broadsheet resume">
+        PRINT DOSSIER
+      </button>
+    </div>
+  </div>
+
+  <!-- Newspaper Masthead & Sticky Nav -->
+  <header class="masthead" id="top">
+    <div class="masthead__meta-row">
+      <span>ISSUE NO. 01 // SPECIAL ENGINEERING MONOGRAPH</span>
+      <span>BANGALORE, KARNATAKA — 560016</span>
+      <span>B.E. AI &amp; ML (VTU) • 2023–PRESENT</span>
+      <span>PRICE: 1 INTERVIEW INVITE</span>
+    </div>
+
+    <div class="masthead__title-band">
+      <div class="crop-mark crop-mark--tl" aria-hidden="true"></div>
+      <div class="crop-mark crop-mark--tr" aria-hidden="true"></div>
+      <div class="masthead__eyebrow">THE ENGINEERING CHRONICLE OF</div>
+      <h1 class="masthead__name">SAMUEL JOSHUA</h1>
+      <div class="masthead__subband">
+        <span class="subband-tag">AI / ML ENGINEERING STUDENT</span>
+        <span class="subband-divider">◆</span>
+        <span class="subband-tag">PYTHON DEVELOPER</span>
+        <span class="subband-divider">◆</span>
+        <span class="subband-tag">COMPUTER VISION &amp; FULL-STACK</span>
+      </div>
+      <div class="crop-mark crop-mark--bl" aria-hidden="true"></div>
+      <div class="crop-mark crop-mark--br" aria-hidden="true"></div>
+    </div>
+
+    <nav class="editorial-nav" aria-label="Primary Portfolio Sections">
+      <a href="#front-page" class="nav-link"><span class="nav-num">01</span> FRONT PAGE</a>
+      <a href="#exhibits" class="nav-link"><span class="nav-num">02</span> LIVE LABS &amp; PROJECTS</a>
+      <a href="#concordance" class="nav-link"><span class="nav-num">03</span> SKILL MATRIX</a>
+      <a href="#credentials" class="nav-link"><span class="nav-num">04</span> EDUCATION &amp; CERTS</a>
+      <a href="#dispatch" class="nav-link nav-link--cta"><span class="nav-num">05</span> WIRE / CONTACT</a>
+    </nav>
+  </header>
+
+  <!-- Running Ticker Tape -->
+  <div class="ticker-wrap" aria-hidden="true">
+    <div class="ticker-track">
+      <span>PYTHON</span><span class="ticker-sep">★</span>
+      <span>TENSORFLOW</span><span class="ticker-sep">★</span>
+      <span>PYTORCH</span><span class="ticker-sep">★</span>
+      <span>OPENCV</span><span class="ticker-sep">★</span>
+      <span>MEDIAPIPE</span><span class="ticker-sep">★</span>
+      <span>GENERATIVE AI</span><span class="ticker-sep">★</span>
+      <span>SOCKET.IO</span><span class="ticker-sep">★</span>
+      <span>NODE.JS &amp; EXPRESS</span><span class="ticker-sep">★</span>
+      <span>MYSQL &amp; MONGODB</span><span class="ticker-sep">★</span>
+      <span>AWS CLOUD</span><span class="ticker-sep">★</span>
+      <span>PYTHON</span><span class="ticker-sep">★</span>
+      <span>TENSORFLOW</span><span class="ticker-sep">★</span>
+      <span>PYTORCH</span><span class="ticker-sep">★</span>
+      <span>OPENCV</span><span class="ticker-sep">★</span>
+      <span>MEDIAPIPE</span><span class="ticker-sep">★</span>
+      <span>GENERATIVE AI</span><span class="ticker-sep">★</span>
+      <span>SOCKET.IO</span><span class="ticker-sep">★</span>
+      <span>NODE.JS &amp; EXPRESS</span><span class="ticker-sep">★</span>
+      <span>MYSQL &amp; MONGODB</span><span class="ticker-sep">★</span>
+      <span>AWS CLOUD</span><span class="ticker-sep">★</span>
+    </div>
+  </div>
+
+  <main class="broadsheet">
+    <!-- SECTION 01: FRONT PAGE HERO & EDITORIAL SUMMARY -->
+    <section class="front-page" id="front-page">
+      <div class="front-page__lead">
+        <div class="lead-kicker">
+          <span class="stamp stamp--red">LEAD FEATURE // VOL. 01</span>
+          <span class="mono-note">PROFILE REF: SJ-BLR-2026</span>
+        </div>
+
+        <h2 class="lead-headline">
+          Building <em>real-time</em> AI systems that see gestures, route ambulances, and guide students.
+        </h2>
+
+        <div class="lead-columns">
+          <p class="dropcap">
+            AI/ML Engineering student pursuing a B.E. in Artificial Intelligence and Machine Learning at HKBK College of Engineering (VTU), Bangalore, with hands-on project experience spanning machine learning, deep learning (TensorFlow, PyTorch), computer vision (OpenCV, MediaPipe), web development (Python, HTML, CSS, JavaScript, MySQL), and AWS cloud tools.
+          </p>
+          <p>
+            Delivered three end-to-end engineering builds: an AI-assisted emergency response platform (<a href="#exhibit-resqnow" class="inline-ref">ResQNow</a>), a live webcam <a href="#exhibit-sign" class="inline-ref">Sign Language Translator</a>, and an <a href="#exhibit-admission" class="inline-ref">AI College Admission Assistant</a>. Backed by seven industry certifications in Machine Learning, Generative AI, Data Science, Cyber Security, and Cloud.
+          </p>
+        </div>
+
+        <div class="lead-actions">
+          <a href="#exhibits" class="brutal-btn brutal-btn--primary">
+            TEST INTERACTIVE PROJECT LABS →
+          </a>
+          <a href="#dispatch" class="brutal-btn brutal-btn--secondary">
+            OPEN WIRE &amp; CONTACT SLIP
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Sidebar: Editorial Dossier Card + Quick Facts -->
+      <aside class="front-page__aside">
+        <div class="dossier-card">
+          <div class="dossier-card__header">
+            <span>DOSSIER // AT A GLANCE</span>
+            <span class="stamp stamp--yellow">VERIFIED</span>
+          </div>
+
+          <div class="halftone-portrait" aria-label="Editorial monogram illustration for Samuel Joshua">
+            <div class="halftone-portrait__grid"></div>
+            <div class="halftone-portrait__monogram">SJ</div>
+            <div class="halftone-portrait__caption">
+              <span>FIG. 01 — BANGALORE, IN</span>
+              <span>B.E. AI/ML • CGPA 7.5</span>
+            </div>
+          </div>
+
+          <dl class="dossier-facts">
+            <div class="fact-row">
+              <dt>DISCIPLINE</dt>
+              <dd>AI / ML &amp; Python Dev</dd>
+            </div>
+            <div class="fact-row">
+              <dt>CURRENTLY</dt>
+              <dd>B.E. AI/ML @ HKBK (VTU)</dd>
+            </div>
+            <div class="fact-row">
+              <dt>SHIPPED</dt>
+              <dd>03 End-to-End Systems</dd>
+            </div>
+            <div class="fact-row">
+              <dt>CERTS</dt>
+              <dd>07 Verified Badges</dd>
+            </div>
+            <div class="fact-row">
+              <dt>TARGET</dt>
+              <dd>Entry-Level AI/ML or SWE</dd>
+            </div>
+          </dl>
+
+          <div class="dossier-links">
+            <a href="mailto:samueljoshua53787@gmail.com" class="mini-pill">EMAIL ↗</a>
+            <a href="https://www.linkedin.com/in/samuel-joshua-9b596a390" target="_blank" rel="noopener noreferrer" class="mini-pill">LINKEDIN ↗</a>
+            <a href="tel:+917022944967" class="mini-pill">CALL ↗</a>
+          </div>
+        </div>
+
+        <!-- Tear-off index note -->
+        <div class="marginalia-box">
+          <div class="marginalia-box__title">EDITOR'S NOTE</div>
+          <p>
+            Every project below includes an <strong>interactive live simulation</strong> built directly from Samuel's system specs—test the crash dispatch rules, animate the 21-point hand landmark tracker, or query the admission desk.
+          </p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- SECTION 02: INTERACTIVE FEATURE EXHIBITS (THE 3 PROJECTS) -->
+    <section class="exhibits" id="exhibits">
+      <div class="section-banner">
+        <div class="section-banner__num">SECTION 02</div>
+        <div>
+          <h2 class="section-banner__title">FEATURED EXHIBITS &amp; LIVE ENGINEERING LABS</h2>
+          <p class="section-banner__sub">
+            Three end-to-end systems from the resume — rendered as playable editorial spreads.
+          </p>
+        </div>
+        <span class="stamp stamp--blue">INTERACTIVE ARCHIVE</span>
+      </div>
+
+      <!-- EXHIBIT 01: RESQNOW -->
+      <article class="exhibit-spread" id="exhibit-resqnow">
+        <div class="exhibit-spread__meta">
+          <span class="exhibit-no">EXHIBIT NO. 01</span>
+          <span class="exhibit-tag">FINAL-YEAR TEAM PROJECT (4 MEMBERS)</span>
+          <span class="exhibit-tag">FULL-STACK &amp; REAL-TIME</span>
+        </div>
+
+        <div class="exhibit-spread__grid">
+          <div class="exhibit-copy">
+            <h3 class="exhibit-title">
+              ResQNow: AI-Assisted Accident Detection &amp; Emergency Response Platform
+            </h3>
+            <p class="exhibit-dek">
+              Real-time coordination engine linking crash victims, ambulance operators, and hospital emergency rooms through kinematic crash detection and Socket.IO dispatch channels.
+            </p>
+
+            <ul class="editorial-bullets">
+              <li>
+                <strong>Full-Stack Coordination:</strong> Built real-time accident reporting and synchronization connecting end-users, ambulance crews, and hospital ER teams.
+              </li>
+              <li>
+                <strong>Role-Based Dashboards:</strong> Engineered dedicated dashboards and instant live status updates across all three responder personas.
+              </li>
+              <li>
+                <strong>Kinematic Crash Rules:</strong> Designed accident detection logic driven by kinematic crash thresholds with an automatic alert pipeline to reduce response delays.
+              </li>
+              <li>
+                <strong>Team &amp; Persistence:</strong> Collaborated in a four-member final-year engineering team backed by MySQL data storage.
+              </li>
+            </ul>
+
+            <div class="stack-row" aria-label="ResQNow technology stack">
+              <span class="tech-chip">Python</span>
+              <span class="tech-chip">JavaScript</span>
+              <span class="tech-chip">Node.js</span>
+              <span class="tech-chip">Express</span>
+              <span class="tech-chip">Socket.IO</span>
+              <span class="tech-chip">MySQL</span>
+              <span class="tech-chip">HTML / CSS</span>
+            </div>
+          </div>
+
+          <!-- Interactive ResQNow Simulator -->
+          <div class="lab-widget" aria-label="Interactive ResQNow Crash Telemetry Simulator">
+            <div class="lab-widget__bar">
+              <span class="lab-title">LAB 01 // KINEMATIC CRASH &amp; DISPATCH SIMULATOR</span>
+              <span class="lab-status" id="resq-status-badge">STANDBY</span>
+            </div>
+
+            <div class="lab-widget__body">
+              <div class="telemetry-controls">
+                <label class="slider-label" for="gforce-slider">
+                  <span>SIMULATED IMPACT DECELERATION</span>
+                  <strong id="gforce-value">1.2 G</strong>
+                </label>
+                <input
+                  id="gforce-slider"
+                  type="range"
+                  min="0.5"
+                  max="8.0"
+                  step="0.1"
+                  value="1.2"
+                  class="brutal-slider"
+                />
+                <div class="threshold-hint">
+                  <span>NORMAL DRIVING (&lt; 3.5 G)</span>
+                  <span>KINEMATIC TRIGGER (&ge; 3.5 G)</span>
+                </div>
+              </div>
+
+              <div class="resq-nodes">
+                <div class="resq-node" id="node-user">
+                  <div class="resq-node__role">01. USER CLIENT</div>
+                  <div class="resq-node__state">Monitoring sensors</div>
+                </div>
+                <div class="resq-arrow">→</div>
+                <div class="resq-node" id="node-amb">
+                  <div class="resq-node__role">02. AMBULANCE</div>
+                  <div class="resq-node__state">Idle on standby</div>
+                </div>
+                <div class="resq-arrow">→</div>
+                <div class="resq-node" id="node-er">
+                  <div class="resq-node__role">03. HOSPITAL ER</div>
+                  <div class="resq-node__state">Awaiting triage</div>
+                </div>
+              </div>
+
+              <div class="lab-terminal" id="resq-log" aria-live="polite">
+                <div>&gt; [SYSTEM] Socket.IO channels open: user, ambulance, hospital_er</div>
+                <div>&gt; [RULE] Kinematic crash threshold armed at 3.5 G</div>
+              </div>
+
+              <div class="lab-actions">
+                <button class="brutal-btn brutal-btn--danger" id="trigger-crash-btn" type="button">
+                  SIMULATE 5.8G CRASH EVENT
+                </button>
+                <button class="brutal-btn brutal-btn--ghost" id="reset-crash-btn" type="button">
+                  RESET
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- EXHIBIT 02: SIGN LANGUAGE TRANSLATOR -->
+      <article class="exhibit-spread" id="exhibit-sign">
+        <div class="exhibit-spread__meta">
+          <span class="exhibit-no">EXHIBIT NO. 02</span>
+          <span class="exhibit-tag">COMPUTER VISION</span>
+          <span class="exhibit-tag">TEXT &amp; SPEECH OUTPUT</span>
+        </div>
+
+        <div class="exhibit-spread__grid exhibit-spread__grid--reverse">
+          <!-- Interactive MediaPipe Hand Landmark Canvas -->
+          <div class="lab-widget" aria-label="Interactive MediaPipe Hand Landmark Visualizer">
+            <div class="lab-widget__bar">
+              <span class="lab-title">LAB 02 // 21-POINT HAND LANDMARK TRACKER</span>
+              <span class="lab-status lab-status--blue" id="sign-fps-badge">LIVE CANVAS</span>
+            </div>
+
+            <div class="lab-widget__body">
+              <div class="canvas-stage">
+                <canvas id="hand-canvas" width="460" height="260"></canvas>
+                <div class="canvas-overlay-tl">MEDIAPIPE // 21 LANDMARKS</div>
+                <div class="canvas-overlay-br" id="sign-detected-word">WORD: HELLO</div>
+              </div>
+
+              <div class="gesture-bar" role="group" aria-label="Select sign gesture preset">
+                <button class="gesture-btn is-active" data-gesture="HELLO" type="button">HELLO</button>
+                <button class="gesture-btn" data-gesture="YES" type="button">YES</button>
+                <button class="gesture-btn" data-gesture="PEACE" type="button">PEACE</button>
+                <button class="gesture-btn" data-gesture="HELP" type="button">HELP</button>
+                <button class="gesture-btn" data-gesture="OK" type="button">OK</button>
+              </div>
+
+              <div class="lab-actions">
+                <button class="brutal-btn brutal-btn--primary" id="speak-gesture-btn" type="button">
+                  🔊 SPEAK TRANSLATED WORD
+                </button>
+                <span class="mono-caption" id="speech-status">Web Speech Output Ready</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="exhibit-copy">
+            <h3 class="exhibit-title">
+              AI-Based Sign Language Translator
+            </h3>
+            <p class="exhibit-dek">
+              Real-time computer vision pipeline capturing live webcam frames, tracking 21-point hand landmarks, and translating gestures into instant text and spoken audio.
+            </p>
+
+            <ul class="editorial-bullets">
+              <li>
+                <strong>Live Vision Pipeline:</strong> Processed continuous webcam video streams using OpenCV and MediaPipe hand landmark tracking.
+              </li>
+              <li>
+                <strong>Gesture-to-Word Mapping:</strong> Extracted spatial landmark coordinates with NumPy to classify hand gestures and map them to readable words.
+              </li>
+              <li>
+                <strong>Multimodal Accessibility Output:</strong> Converts recognized signs directly into on-screen text and synthesized speech output in real time.
+              </li>
+            </ul>
+
+            <div class="stack-row" aria-label="Sign Language Translator technology stack">
+              <span class="tech-chip">Python</span>
+              <span class="tech-chip">OpenCV</span>
+              <span class="tech-chip">MediaPipe</span>
+              <span class="tech-chip">NumPy</span>
+              <span class="tech-chip">Computer Vision</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- EXHIBIT 03: AI COLLEGE ADMISSION SYSTEM -->
+      <article class="exhibit-spread" id="exhibit-admission">
+        <div class="exhibit-spread__meta">
+          <span class="exhibit-no">EXHIBIT NO. 03</span>
+          <span class="exhibit-tag">AI ASSISTANT</span>
+          <span class="exhibit-tag">WEB INTERFACE + PYTHON BACKEND</span>
+        </div>
+
+        <div class="exhibit-spread__grid">
+          <div class="exhibit-copy">
+            <h3 class="exhibit-title">
+              AI-Based College Admission System
+            </h3>
+            <p class="exhibit-dek">
+              Interactive admission guidance assistant delivering personalized academic recommendations and instant query resolution through a Python backend and web UI.
+            </p>
+
+            <ul class="editorial-bullets">
+              <li>
+                <strong>Personalized Guidance:</strong> Built an AI-powered assistant that walks prospective students through eligibility, stream options, and admission steps.
+              </li>
+              <li>
+                <strong>Instant Query Resolution:</strong> Automates responses to frequent student questions to remove bottlenecks during peak admission cycles.
+              </li>
+              <li>
+                <strong>End-to-End Ownership:</strong> Developed both the responsive front-end interface (HTML, CSS, JavaScript) and the core Python backend logic.
+              </li>
+            </ul>
+
+            <div class="stack-row" aria-label="Admission System technology stack">
+              <span class="tech-chip">Python</span>
+              <span class="tech-chip">HTML</span>
+              <span class="tech-chip">CSS</span>
+              <span class="tech-chip">JavaScript</span>
+            </div>
+          </div>
+
+          <!-- Interactive Admission Query Desk -->
+          <div class="lab-widget" aria-label="Interactive AI College Admission Query Desk">
+            <div class="lab-widget__bar">
+              <span class="lab-title">LAB 03 // ADMISSION QUERY DESK</span>
+              <span class="lab-status lab-status--green">ASSISTANT ONLINE</span>
+            </div>
+
+            <div class="lab-widget__body">
+              <div class="prompt-chips">
+                <button class="prompt-chip" data-query="eligibility" type="button">
+                  "Am I eligible for B.E. AI &amp; ML?"
+                </button>
+                <button class="prompt-chip" data-query="documents" type="button">
+                  "What documents do I need?"
+                </button>
+                <button class="prompt-chip" data-query="recommend" type="button">
+                  "Recommend a track for PCMC + Python"
+                </button>
+              </div>
+
+              <div class="admission-slip" id="admission-output" aria-live="polite">
+                <div class="admission-slip__head">
+                  <span>COUNSELOR SLIP #042</span>
+                  <span>PYTHON LOGIC ENGINE</span>
+                </div>
+                <p class="admission-slip__body">
+                  Select a student prompt above or enter a question below to preview personalized admission guidance.
+                </p>
+              </div>
+
+              <form class="admission-form" id="admission-form">
+                <input
+                  type="text"
+                  id="admission-input"
+                  placeholder="Ask about eligibility, documents, tracks..."
+                  aria-label="Ask admission question"
+                />
+                <button class="brutal-btn brutal-btn--primary" type="submit">QUERY</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- SECTION 03: TECHNICAL CONCORDANCE / SKILL MATRIX -->
+    <section class="concordance" id="concordance">
+      <div class="section-banner">
+        <div class="section-banner__num">SECTION 03</div>
+        <div>
+          <h2 class="section-banner__title">TECHNICAL CONCORDANCE &amp; STACK INDEX</h2>
+          <p class="section-banner__sub">
+            Filter every language, framework, database, and cloud tool across Samuel's engineering toolkit.
+          </p>
+        </div>
+        <div class="filter-tabs" role="tablist" aria-label="Filter technical skills">
+          <button class="filter-tab is-active" data-filter="all" type="button">ALL (24)</button>
+          <button class="filter-tab" data-filter="ai" type="button">AI / CV</button>
+          <button class="filter-tab" data-filter="lang" type="button">LANGUAGES</button>
+          <button class="filter-tab" data-filter="web" type="button">WEB &amp; REALTIME</button>
+          <button class="filter-tab" data-filter="data" type="button">DATA / CLOUD / TOOLS</button>
+        </div>
+      </div>
+
+      <div class="skill-grid" id="skill-grid">
+        <!-- Populated & filterable cleanly -->
+      </div>
+    </section>
+
+    <!-- SECTION 04: EDUCATION & CERTIFICATIONS -->
+    <section class="credentials" id="credentials">
+      <div class="section-banner">
+        <div class="section-banner__num">SECTION 04</div>
+        <div>
+          <h2 class="section-banner__title">ACADEMIC RECORD &amp; CERTIFIED CREDENTIALS</h2>
+          <p class="section-banner__sub">
+            Formal engineering education in Bangalore paired with 7 verified industry certifications.
+          </p>
+        </div>
+        <span class="stamp stamp--red">TRANSCRIPT // ARCHIVE</span>
+      </div>
+
+      <div class="credentials-grid">
+        <!-- Education Column -->
+        <div class="cred-panel">
+          <div class="cred-panel__header">
+            <span>ACADEMIC CHRONOLOGY</span>
+            <span>BANGALORE, IN</span>
+          </div>
+
+          <ol class="edu-timeline">
+            <li class="edu-item">
+              <div class="edu-year">2023 — PRESENT</div>
+              <div class="edu-content">
+                <div class="edu-badge-row">
+                  <span class="edu-score">CGPA: 7.5</span>
+                  <span class="edu-board">VTU</span>
+                </div>
+                <h3>Bachelor of Engineering (B.E.) — Artificial Intelligence &amp; Machine Learning</h3>
+                <p>HKBK College of Engineering, Visvesvaraya Technological University (VTU), Bangalore</p>
+              </div>
+            </li>
+
+            <li class="edu-item">
+              <div class="edu-year">2021 — 2023</div>
+              <div class="edu-content">
+                <div class="edu-badge-row">
+                  <span class="edu-score">82%</span>
+                  <span class="edu-board">PCMC SCIENCE</span>
+                </div>
+                <h3>Pre-University Course (PCMC), Science</h3>
+                <p>New Baldwin International College, Bangalore</p>
+              </div>
+            </li>
+
+            <li class="edu-item">
+              <div class="edu-year">2020</div>
+              <div class="edu-content">
+                <div class="edu-badge-row">
+                  <span class="edu-score">64%</span>
+                  <span class="edu-board">CBSE BOARD</span>
+                </div>
+                <h3>Secondary School (SSLC)</h3>
+                <p>New Baldwin International School, Bangalore</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Certifications Column -->
+        <div class="cred-panel">
+          <div class="cred-panel__header">
+            <span>CERTIFICATION STAMPS (07)</span>
+            <span>VERIFIED CREDENTIALS</span>
+          </div>
+
+          <ul class="cert-stamp-grid">
+            <li class="cert-card">
+              <span class="cert-issuer">IBM</span>
+              <span class="cert-title">Machine Learning</span>
+              <span class="cert-code">CERT // ML-01</span>
+            </li>
+            <li class="cert-card">
+              <span class="cert-issuer">AMAZON WEB SERVICES (AWS)</span>
+              <span class="cert-title">Generative AI</span>
+              <span class="cert-code">CERT // GENAI-02</span>
+            </li>
+            <li class="cert-card">
+              <span class="cert-issuer">NASSCOM</span>
+              <span class="cert-title">AI Data Analyst</span>
+              <span class="cert-code">CERT // DATA-03</span>
+            </li>
+            <li class="cert-card">
+              <span class="cert-issuer">INFOSYS</span>
+              <span class="cert-title">Data Science</span>
+              <span class="cert-code">CERT // DS-04</span>
+            </li>
+            <li class="cert-card">
+              <span class="cert-issuer">ORACLE</span>
+              <span class="cert-title">Oracle Agentic AI Certified Foundations Associate</span>
+              <span class="cert-code">CERT // AGENTIC-05</span>
+            </li>
+            <li class="cert-card">
+              <span class="cert-issuer">SKILL INDIA HUB</span>
+              <span class="cert-title">Cyber Security</span>
+              <span class="cert-code">CERT // SEC-06</span>
+            </li>
+            <li class="cert-card cert-card--wide">
+              <span class="cert-issuer">GOOGLE</span>
+              <span class="cert-title">Google Certified Student</span>
+              <span class="cert-code">CERT // GCS-07</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05: TEAR-OFF DISPATCH / CONTACT COUPON -->
+    <section class="dispatch" id="dispatch">
+      <div class="perforation" aria-hidden="true">
+        <span>✂ TEAR ALONG PERFORATED LINE FOR DIRECT CONTACT &amp; HIRING DISPATCH ✂</span>
+      </div>
+
+      <div class="coupon-box">
+        <div class="coupon-box__left">
+          <span class="stamp stamp--yellow">DIRECT DISPATCH // AVAILABLE NOW</span>
+          <h2 class="coupon-headline">
+            Ready to contribute to your <em>AI/ML</em> or <em>Software Engineering</em> team.
+          </h2>
+          <p class="coupon-copy">
+            Based in Bangalore, Karnataka (560016). Open to internships, entry-level AI/ML Engineer, Python Developer, and Full-Stack Software Engineer roles.
+          </p>
+
+          <div class="contact-table">
+            <div class="contact-row">
+              <span class="contact-label">EMAIL</span>
+              <a href="mailto:samueljoshua53787@gmail.com" class="contact-val">samueljoshua53787@gmail.com</a>
+              <button class="copy-btn" data-copy="samueljoshua53787@gmail.com" type="button">COPY</button>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">PHONE</span>
+              <a href="tel:+917022944967" class="contact-val">+91 7022944967</a>
+              <button class="copy-btn" data-copy="+91 7022944967" type="button">COPY</button>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">LINKEDIN</span>
+              <a
+                href="https://www.linkedin.com/in/samuel-joshua-9b596a390"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-val"
+              >
+                linkedin.com/in/samuel-joshua-9b596a390 ↗
+              </a>
+              <button class="copy-btn" data-copy="https://www.linkedin.com/in/samuel-joshua-9b596a390" type="button">COPY</button>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">LOCATION</span>
+              <span class="contact-val">Bangalore, Karnataka 560016</span>
+              <span class="contact-tag">IST (UTC+5:30)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="coupon-box__right">
+          <div class="wire-card">
+            <div class="wire-card__title">SEND QUICK TELEGRAM / INTERVIEW NOTE</div>
+            <form id="wire-form" class="wire-form">
+              <label>
+                <span>YOUR NAME / ORG</span>
+                <input type="text" id="wire-sender" required placeholder="Recruiter / Engineering Lead" />
+              </label>
+              <label>
+                <span>ROLE OR TOPIC</span>
+                <input type="text" id="wire-role" required placeholder="Entry-Level AI/ML Engineer" />
+              </label>
+              <label>
+                <span>MESSAGE</span>
+                <textarea id="wire-msg" rows="3" required placeholder="Let's schedule an interview call..."></textarea>
+              </label>
+              <button type="submit" class="brutal-btn brutal-btn--primary brutal-btn--full">
+                COMPOSE EMAIL DISPATCH →
+              </button>
+            </form>
+            <p class="wire-note" id="wire-feedback">
+              Opens your mail client pre-addressed to Samuel Joshua.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <div>SAMUEL JOSHUA — VOL. 01 PORTFOLIO EDITION</div>
+    <div>PRINTED IN HTML, CSS &amp; VANILLA JS • NEO-BRUTALIST EDITORIAL SYSTEM</div>
+    <div><a href="#top">BACK TO MASTHEAD ↑</a></div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
